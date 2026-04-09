@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us – Paws Rescue</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* ADDITIONAL ABOUT PAGE STYLES */
+  .icon-card {
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+  }
+  .icon-card:hover {transform: translateY(-6px);}
+  .icon-card img {width:60px; margin-bottom:15px;}
+
+  .stats-container {
+    display:flex;
+    justify-content:space-evenly;
+    gap:30px;
+    flex-wrap:wrap;
+  }
+  .stat-box {
+    background:#fff;
+    border-radius:12px;
+    padding:30px;
+    width:180px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    text-align:center;
+  }
+  .stat-box h3 {font-size:36px; color:#FF6F61;}
+  .timeline {
+    border-left:3px solid #FF6F61;
+    margin:30px 0;
+    padding-left:20px;
+  }
+  .timeline div {
+    margin-bottom:25px;
+    position:relative;
+  }
+  .timeline div::before {
+    content:"";
+    position:absolute;
+    left:-13px;
+    top:0;
+    height:15px;
+    width:15px;
+    background:#FF6F61;
+    border-radius:50%;
+  }
+  .team-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+  }
+  .team-card {
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    overflow:hidden;
+    text-align:center;
+    transition:0.3s;
+  }
+  .team-card:hover {transform:scale(1.05);}
+  .team-card img {width:100%; height:250px; object-fit:cover;}
+  .team-card h4 {margin:15px 0 5px;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1><a href="index.html" class="header-logo">Paws Rescue</a></h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="fundraisers.html">Fundraisers</a>
+    <a href="adopt.html">Adopt</a>
+    <a href="about.html">About</a>
+    <a href="donate.html" class="donate-btn">Donate</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>About Paws Rescue</h1>
+  <p>Dedicated to saving animals through rescue, care, and adoption.</p>
+</section>
+
+<section class="section">
+  <h2>Our Mission & Vision</h2>
+
+  <div class="cards">
+    <div class="icon-card">
+      <img src="icons/mission.png" alt="Mission">
+      <h3>Our Mission</h3>
+      <p>To rescue, rehabilitate, and rehome animals in need.</p>
+    </div>
+
+    <div class="icon-card">
+      <img src="icons/vision.png" alt="Vision">
+      <h3>Our Vision</h3>
+      <p>A world where every animal is safe, cared for, and loved.</p>
+    </div>
+
+    <div class="icon-card">
+      <img src="icons/heart.png" alt="Values">
+      <h3>Core Values</h3>
+      <p>Compassion, Care, Community, Dignity & Respect.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Impact So Far</h2>
+  <div class="stats-container">
+    <div class="stat-box">
+      <h3 class="counter" data-target="1200">0</h3>
+      <p>Animals Rescued</p>
+    </div>
+    <div class="stat-box">
+      <h3 class="counter" data-target="820">0</h3>
+      <p>Adoptions Completed</p>
+    </div>
+    <div class="stat-box">
+      <h3 class="counter" data-target="450">0</h3>
+      <p>Active Volunteers</p>
+    </div>
+    <div class="stat-box">
+      <h3 class="counter" data-target="300">0</h3>
+      <p>Fundraising Events</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Our History</h2>
+  <div class="timeline">
+    <div>
+      <h4>2015</h4>
+      <p>Paws Rescue was founded by a group of animal lovers.</p>
+    </div>
+    <div>
+      <h4>2017</h4>
+      <p>First shelter opened and first rescue team deployed.</p>
+    </div>
+    <div>
+      <h4>2019</h4>
+      <p>Reached 500 animals rescued milestone.</p>
+    </div>
+    <div>
+      <h4>2021</h4>
+      <p>Expanded adoption centers nationwide.</p>
+    </div>
+    <div>
+      <h4>2023</h4>
+      <p>Partnerships with local vets and communities strengthened.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <h2>Meet Our Team</h2>
+  <div class="team-grid">
+
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80">
+      <h4>Jane Smith</h4>
+      <p>Founder & CEO</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1531891437562-2e97f4a7b160?auto=format&fit=crop&w=800&q=80">
+      <h4>Mark Johnson</h4>
+      <p>Head of Rescue Operations</p>
+    </div>
+
+    <div class="team-card">
+      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80">
+      <h4>Linda Brown</h4>
+      <p>Volunteer Coordinator</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="cta">
+  <h2>Join Our Mission</h2>
+  <p>Together we can give every animal a second chance.</p>
+  <a href="donate.html" class="btn">Support Now</a>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h3>Paws Rescue</h3>
+      <p>We rescue, rehabilitate, & rehome animals in need.</p>
+      <p>Email: <a href="mailto:contact@pawsrescue.org">contact@pawsrescue.org</a></p>
+      <p>Phone: <a href="tel:+639123456789">+63 912 345 6789</a></p>
+      <p>Address: 123 Paw Street, Manila, Philippines</p>
+    </div>
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="fundraisers.html">Fundraisers</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="about.html">About Us</a>
+      <a href="donate.html">Donate</a>
+    </div>
+    <div class="footer-section social">
+      <h4>Connect With Us</h4>
+      <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Paws Rescue Foundation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const counters = document.querySelectorAll('.counter');
+counters.forEach(counter => {
+  counter.innerText = '0';
+  const target = +counter.getAttribute('data-target');
+  const update = () => {
+    const c = +counter.innerText;
+    const inc = target / 200;
+    if (c < target) {
+      counter.innerText = `${Math.ceil(c + inc)}`;
+      setTimeout(update, 10);
+    } else {
+      counter.innerText = target;
+    }
+  };
+  update();
+});
+</script>
+
+</body>
+</html>

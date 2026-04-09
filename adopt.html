@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Adopt | Paws Rescue Foundation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1><a href="index.html" class="header-logo">🐾 Paws Rescue</a></h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="fundraisers.html">Fundraisers</a>
+<a href="adopt.html">Adopt</a>
+<a href="about.html">About</a>
+<a href="donate.html" class="donate-btn">Donate</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Adopt a Friend</h1>
+<p>Give a forever home to our rescued cats and dogs.</p>
+<a href="donate.html" class="btn">Donate & Help</a>
+</section>
+
+<div class="toc">
+<h3>Quick Links</h3>
+<a href="#cats">Cats Available</a>
+<a href="#dogs">Dogs Available</a>
+<a href="#process">Adoption Process</a>
+</div>
+
+<section class="section fade-in" id="cats">
+<h2>Cats Available for Adoption</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80">
+<h3>Whiskers</h3>
+<p>2-year-old tabby, friendly and playful.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80">
+<h3>Luna</h3>
+<p>1-year-old Siamese, loves cuddles and attention.</p>
+</div>
+</div>
+</section>
+
+<section class="section fade-in" id="dogs">
+<h2>Dogs Available for Adoption</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=800&q=80">
+<h3>Buddy</h3>
+<p>3-year-old Labrador mix, great with kids.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80">
+<h3>Daisy</h3>
+<p>2-year-old Beagle mix, energetic and loving.</p>
+</div>
+</div>
+</section>
+
+<div class="section">
+    <h2>Adoption Process</h2>
+    <div class="highlight-card">
+        <p>Step 1: Fill out the application form.<br>
+        Step 2: Attend an orientation session.<br>
+        Step 3: Meet your potential furry friend.<br>
+        Step 4: Complete adoption paperwork.</p>
+    </div>
+</div>
+
+<section class="cta fade-in">
+<h2>Make a Difference Today</h2>
+<p>Your support helps more animals find loving homes.</p>
+<a href="donate.html" class="btn">Donate Now</a>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- LEFT: Branding & Short Tagline -->
+    <div class="footer-section about">
+      <h3>Paws Rescue</h3>
+      <p>We rescue, rehabilitate, & rehome animals in need.</p>
+      <p>Email: <a href="mailto:contact@pawsrescue.org">contact@pawsrescue.org</a></p>
+      <p>Phone: <a href="tel:+639123456789">+63 912 345 6789</a></p>
+      <p>Address: 123 Paw Street, Manila, Philippines</p>
+    </div>
+
+    <!-- MIDDLE: Navigation Links -->
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="fundraisers.html">Fundraisers</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="about.html">About Us</a>
+      <a href="donate.html">Donate</a>
+    </div>
+
+    <!-- RIGHT: Social Media (use your own icons/links) -->
+    <div class="footer-section social">
+      <h4>Connect With Us</h4>
+      <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT NOTICE -->
+  <div class="footer-bottom">
+    <p>© 2026 Paws Rescue Foundation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = {threshold:0.1, rootMargin:"0px 0px -50px 0px"};
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+faders.forEach(fader=>appearOnScroll.observe(fader));
+</script>
+
+</body>
+</html>

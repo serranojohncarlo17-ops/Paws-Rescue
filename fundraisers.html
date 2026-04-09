@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fundraisers | Paws Rescue Foundation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1><a href="index.html" class="header-logo">🐾 Paws Rescue</a></h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="fundraisers.html">Fundraisers</a>
+<a href="adopt.html">Adopt</a>
+<a href="about.html">About</a>
+<a href="donate.html" class="donate-btn">Donate</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Our Fundraisers</h1>
+<p>Join our events and campaigns to support rescued animals.</p>
+<a href="donate.html" class="btn">Start a Fundraiser</a>
+</section>
+
+<div class="toc">
+<h3>Quick Links</h3>
+<a href="#crowdfunding">Online Campaigns</a>
+<a href="#events">Community Events</a>
+<a href="#tips">Fundraising Tips</a>
+</div>
+
+<section class="section fade-in" id="crowdfunding">
+<h2>Online Campaigns</h2>
+<p>Our crowdfunding campaigns allow donors worldwide to support our shelter. Transparent tracking ensures your donations make a real impact.</p>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1583337130417-0bde1a6b93e3?auto=format&fit=crop&w=800&q=80">
+<h3>Pet Medical Fund</h3>
+<p>Help cover emergency vet costs for rescued animals.</p>
+<div class="progress-container"><div class="progress-bar" style="width:70%"></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=800&q=80">
+<h3>Winter Shelter Drive</h3>
+<p>Provide warm bedding and food during the cold months.</p>
+<div class="progress-container"><div class="progress-bar" style="width:55%"></div></div>
+</div>
+</div>
+</section>
+
+<section class="section fade-in" id="events">
+<h2>Community Events</h2>
+<p>We organize engaging events to involve local communities and raise funds while spreading awareness about animal welfare.</p>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80">
+<h3>Pet Walkathon</h3>
+<p>Walk with your furry friends and collect pledges for shelter animals.</p>
+<div class="progress-container"><div class="progress-bar" style="width:80%"></div></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1530281700549-017aa75c9a52?auto=format&fit=crop&w=800&q=80">
+<h3>Pet Costume Contest</h3>
+<p>Fun community event that raises awareness and funds simultaneously.</p>
+<div class="progress-container"><div class="progress-bar" style="width:40%"></div></div>
+</div>
+</div>
+</section>
+
+<div class="section">
+    <h2>Fundraising Tips</h2>
+    <div class="highlight-card">
+        <p>Leverage social media for wider reach.<br>
+        Engage local businesses for sponsorships.<br>
+        Host online auctions or pet-related challenges.<br>
+        Provide updates and thank donors to keep momentum.</p>
+    </div>
+</div>
+
+
+<section class="cta fade-in">
+<h2>Start Your Own Fundraiser</h2>
+<p>Every campaign helps provide food, medical care, and shelter for rescued animals.</p>
+<a href="donate.html" class="btn">Get Started</a>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- LEFT: Branding & Short Tagline -->
+    <div class="footer-section about">
+      <h3>Paws Rescue</h3>
+      <p>We rescue, rehabilitate, & rehome animals in need.</p>
+      <p>Email: <a href="mailto:contact@pawsrescue.org">contact@pawsrescue.org</a></p>
+      <p>Phone: <a href="tel:+639123456789">+63 912 345 6789</a></p>
+      <p>Address: 123 Paw Street, Manila, Philippines</p>
+    </div>
+
+    <!-- MIDDLE: Navigation Links -->
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="fundraisers.html">Fundraisers</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="about.html">About Us</a>
+      <a href="donate.html">Donate</a>
+    </div>
+
+    <!-- RIGHT: Social Media (use your own icons/links) -->
+    <div class="footer-section social">
+      <h4>Connect With Us</h4>
+      <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT NOTICE -->
+  <div class="footer-bottom">
+    <p>© 2026 Paws Rescue Foundation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = {threshold:0.1, rootMargin:"0px 0px -50px 0px"};
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+faders.forEach(fader=>appearOnScroll.observe(fader));
+</script>
+
+</body>
+</html>

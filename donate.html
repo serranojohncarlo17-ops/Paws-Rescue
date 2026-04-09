@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Donate | Paws Rescue Foundation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1><a href="index.html" class="header-logo">🐾 Paws Rescue</a></h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="fundraisers.html">Fundraisers</a>
+<a href="adopt.html">Adopt</a>
+<a href="about.html">About</a>
+<a href="donate.html" class="donate-btn">Donate</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Support Our Mission</h1>
+<p>Your donation helps save lives and provide care to rescued animals.</p>
+<a href="#ways" class="btn">Donate Now</a>
+</section>
+
+<div class="toc">
+<h3>Quick Links</h3>
+<a href="#ways">Ways to Donate</a>
+<a href="#impact">Your Impact</a>
+<a href="#campaigns">Ongoing Campaigns</a>
+</div>
+
+<section class="section fade-in" id="ways">
+<h2>Ways to Donate</h2>
+<div class="cards">
+<div class="card">
+<h3>One-Time Donation</h3>
+<p>Make an immediate impact by providing food, medical care, and shelter.</p>
+</div>
+<div class="card">
+<h3>Monthly Support</h3>
+<p>Become a monthly donor and ensure consistent care for our animals.</p>
+</div>
+<div class="card">
+<h3>Sponsor an Animal</h3>
+<p>Provide direct support to a specific animal in need.</p>
+</div>
+</div>
+</section>
+
+<section class="section fade-in" id="impact">
+<h2>Your Impact</h2>
+<p>Every contribution goes directly to improving the lives of our rescue animals.</p>
+<div class="cards">
+<div class="card">
+<h3>Medical Care</h3>
+<p>Vaccinations, surgeries, and emergency treatments for rescued pets.</p>
+</div>
+<div class="card">
+<h3>Food & Shelter</h3>
+<p>Nutritious meals and safe shelter environments year-round.</p>
+</div>
+<div class="card">
+<h3>Community Outreach</h3>
+<p>Educational programs and awareness campaigns to prevent animal cruelty.</p>
+</div>
+</div>
+</section>
+
+<section class="section fade-in" id="campaigns">
+<h2>Ongoing Campaigns</h2>
+<p>Join our active fundraising campaigns to make a direct difference.</p>
+<div class="cards">
+<div class="card">
+<h3>Winter Care Drive</h3>
+<p>Providing blankets and nutrition for animals in colder months.</p>
+<div class="progress-container"><div class="progress-bar" style="width:65%"></div></div>
+</div>
+<div class="card">
+<h3>Emergency Vet Fund</h3>
+<p>Supports urgent medical needs for injured or sick animals.</p>
+<div class="progress-container"><div class="progress-bar" style="width:45%"></div></div>
+</div>
+</div>
+</section>
+
+<section class="cta fade-in">
+<h2>Donate Today</h2>
+<p>Your generosity saves lives and builds a better future for rescued pets.</p>
+<a href="#ways" class="btn">Contribute Now</a>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- LEFT: Branding & Short Tagline -->
+    <div class="footer-section about">
+      <h3>Paws Rescue</h3>
+      <p>We rescue, rehabilitate, & rehome animals in need.</p>
+      <p>Email: <a href="mailto:contact@pawsrescue.org">contact@pawsrescue.org</a></p>
+      <p>Phone: <a href="tel:+639123456789">+63 912 345 6789</a></p>
+      <p>Address: 123 Paw Street, Manila, Philippines</p>
+    </div>
+
+    <!-- MIDDLE: Navigation Links -->
+    <div class="footer-section links">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="fundraisers.html">Fundraisers</a>
+      <a href="adopt.html">Adopt</a>
+      <a href="about.html">About Us</a>
+      <a href="donate.html">Donate</a>
+    </div>
+
+    <!-- RIGHT: Social Media (use your own icons/links) -->
+    <div class="footer-section social">
+      <h4>Connect With Us</h4>
+      <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="icons/instagram.png" alt="Instagram"></a>
+      <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT NOTICE -->
+  <div class="footer-bottom">
+    <p>© 2026 Paws Rescue Foundation. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+const appearOptions = {threshold:0.1, rootMargin:"0px 0px -50px 0px"};
+const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, appearOptions);
+faders.forEach(fader=>appearOnScroll.observe(fader));
+</script>
+
+</body>
+</html>
